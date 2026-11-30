@@ -1,7 +1,6 @@
 <!doctype html>
-<html lang="ko"><head>
-  <meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="완성된 매뉴얼 비서(②)를 내 것으로 바꿔 보고, 내 반복 업무로 나만의 비서(③)를 처음부터 만듭니다."><title>AS 매뉴얼 비서와
-내 업무 에이전트 · Gemini Enterprise 실무 활용</title>
+<html lang="ko"><head><meta name="robots" content="noindex, nofollow"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="권역별 파일을 표준 양식으로 합치고 누락을 찾아낸 뒤, 내 반복 업무 하나를 에이전트로 만듭니다."><title>표준 양식 취합 비서와
+내 업무 에이전트 · Gemini Enterprise 실무 활용 Ver2.</title>
 
 <style>:root{--ink:#172d35;--muted:#586970;--accent:#00796d;--line:#dce6e6;--soft:#f2f7f6;--cream:#faf8f3;--radius:16px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:#fff;color:var(--ink);font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:17px;line-height:1.8;word-break:keep-all}a{color:var(--accent);text-underline-offset:4px}button,input,textarea{font:inherit}button,a,input,textarea{touch-action:manipulation}button{cursor:pointer}:focus-visible{outline:3px solid #148dcb;outline-offset:5px}.skip{position:fixed;top:-100px;left:20px;background:#fff;z-index:20}.skip:focus{top:12px}.site-header{max-width:1200px;margin:auto;padding:25px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:15px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:700}.brand-mark{font-family:Georgia,serif;font-size:24px;border-right:1px solid var(--line);padding-right:17px}.brand-mark span{color:var(--accent)}.brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);margin-top:3px}.site-header nav{display:flex;gap:26px;font-size:14px}.site-header nav a{text-decoration:none;color:var(--muted);padding:5px 0}.site-header nav a[aria-current]{color:var(--accent);font-weight:700;border-bottom:2px solid var(--accent)}main{max-width:1200px;margin:auto}.hero{padding:76px 24px 66px;display:grid;grid-template-columns:1.35fr 1fr;gap:74px;align-items:center}.eyebrow{font-size:11px;letter-spacing:2px;font-weight:700;color:var(--accent);margin:0 0 17px}h1{font-size:clamp(36px,4.2vw,58px);line-height:1.25;letter-spacing:-2px;margin:0 0 25px;max-width:680px}.lead{color:var(--muted);font-size:19px;line-height:1.85;max-width:580px}.hero-meta{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:27px 0}.hero-meta span+span{border-left:1px solid var(--line);padding-left:12px}.button{display:inline-flex;justify-content:space-between;align-items:center;gap:32px;padding:12px 22px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-size:14px;font-weight:700}.primary{background:var(--accent);color:#fff;border-color:var(--accent)}.hero-aside{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:34px;position:relative}.hero-aside:before{content:"";display:block;width:42px;height:3px;background:var(--accent);margin-bottom:30px}.hero-aside h2{font-size:27px;line-height:1.4;margin:0 0 14px;letter-spacing:-.8px}.hero-aside p:not(.eyebrow){color:var(--muted);font-size:14px}.mini-flow{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:26px 0}.mini-flow span{background:white;border:1px solid var(--line);padding:10px 13px;border-radius:8px;font-size:13px}.mini-flow i{font-style:normal;color:var(--accent)}.aside-note{font-size:12px!important;border-top:1px solid var(--line);padding-top:18px;margin-bottom:0}.section-nav-wrap{position:sticky;top:0;background:rgba(255,255,255,.97);z-index:10;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.section-nav{display:flex;justify-content:space-between;padding:16px 24px;gap:16px}.section-nav a{font-size:14px;color:var(--muted);text-decoration:none;white-space:nowrap}.section-nav span{color:var(--accent);font-size:10px;margin-right:9px}.section-nav a.active{color:var(--accent);font-weight:700}.content-layout{display:grid;grid-template-columns:180px minmax(0,1fr);gap:60px;padding:65px 24px 80px}.margin-note{align-self:start;position:sticky;top:100px;color:var(--muted);font-size:13px}.margin-note small{display:block;font-size:11px;line-height:1.8;margin-top:24px}.print-button{border:1px solid var(--line);background:white;color:var(--muted);border-radius:7px;padding:7px 12px;font-size:12px}.manuscript{min-width:0}.chapter{padding-bottom:58px;margin-bottom:54px;border-bottom:1px solid var(--line);scroll-margin-top:90px}.chapter:last-child{margin-bottom:0}.chapter h2{font-size:31px;line-height:1.45;letter-spacing:-1px;margin:8px 0 20px}.chapter h3{font-size:21px;line-height:1.6;letter-spacing:-.4px;margin:28px 0 14px}.chapter p{margin:14px 0}.section-kicker{color:var(--accent);font-size:12px;letter-spacing:1px;font-weight:700}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:25px 0}.card{border:1px solid var(--line);padding:24px;border-radius:var(--radius)}.card .number{color:var(--accent);font-family:Georgia,serif;font-size:29px}.card h3{margin:12px 0 9px;font-size:19px}.card p{font-size:14px;color:var(--muted);line-height:1.8}.card a{font-size:14px;font-weight:700}.schedule{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:28px 0}.schedule>div{padding:21px;background:var(--soft);border-right:1px solid var(--line)}.schedule>div:last-child{border:0}.schedule strong{display:block;font-size:25px;color:var(--accent)}.schedule p{font-size:13px;line-height:1.7}.callout{background:var(--cream);border-left:3px solid #b39757;padding:19px 24px;border-radius:0 10px 10px 0;font-size:14px;margin:25px 0}.callout.info{background:var(--soft);border-color:var(--accent)}.step{border-top:1px solid var(--line);padding:25px 0}.step-heading{display:flex;gap:15px;align-items:baseline}.step-heading span{font-size:12px;color:var(--accent);font-weight:700}.step h3{margin:0 0 16px}.step dl{display:grid;grid-template-columns:95px 1fr;gap:11px 18px;font-size:15px;margin:10px 0}.step dt{font-weight:700;color:var(--muted)}.step dd{margin:0}.prompt-box{border:1px solid #c6ded9;background:#f3f8f6;border-radius:12px;overflow:hidden;margin:18px 0}.prompt-head{display:flex;justify-content:space-between;align-items:center;padding:10px 18px;border-bottom:1px solid #d8e8e3;font-size:12px;font-weight:700;color:var(--accent)}.copy-button,.note-copy{border:1px solid #c5d8d4;background:white;border-radius:6px;padding:5px 12px;font-size:12px;color:var(--accent)}pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:18px;font-family:inherit;font-size:15px;line-height:1.8}code{overflow-wrap:anywhere}details{border:1px solid var(--line);border-radius:10px;padding:14px 20px;margin:14px 0;font-size:15px}summary{font-weight:700;cursor:pointer}.checklist{display:grid;gap:10px;background:var(--soft);padding:22px;border-radius:12px;margin:20px 0}.checklist label{display:flex;align-items:flex-start;gap:12px;font-size:15px;cursor:pointer}.checklist input{width:18px;height:18px;flex-shrink:0;margin-top:5px;accent-color:var(--accent)}.checklist label:has(input:checked){color:#52746d}.choice-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:23px 0 0}.choice-tabs button{border:1px solid var(--line);border-radius:8px;background:white;padding:8px 15px;font-size:14px;color:var(--muted)}.choice-tabs button[aria-selected=true]{background:var(--accent);color:white;border-color:var(--accent)}.choice-panel{background:var(--soft);border-radius:12px;padding:20px 24px;margin-top:12px;font-size:15px}.choice-panel[hidden]{display:none}.worksheet{margin:24px 0}.worksheet label{display:block;font-size:14px;font-weight:700;margin:18px 0 8px}.worksheet textarea{width:100%;min-height:80px;resize:vertical;border:1px solid var(--line);border-radius:9px;padding:13px;color:var(--ink);font-size:15px;line-height:1.7}.worksheet textarea:focus{border-color:var(--accent)}.note-tools{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:12px}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px;margin:24px 0}th{text-align:left;background:var(--soft);padding:12px;border-bottom:1px solid var(--line)}td{padding:13px 12px;border-bottom:1px solid var(--line);vertical-align:top}figure{margin:28px 0}figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px}figcaption{color:var(--muted);font-size:12px;margin-top:8px}.download-row{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.week-list{margin:25px 0}.week-row{display:flex;align-items:center;gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}.week-row .week-num{font-family:Georgia,serif;color:var(--accent);font-size:28px;min-width:45px}.week-row>div{flex:1}.week-row h3{font-size:19px;margin:0}.week-row p{font-size:13px;color:var(--muted);margin:5px 0}.week-row a{font-size:14px;font-weight:700}.tag{font-size:11px;background:var(--soft);color:var(--muted);padding:4px 9px;border-radius:5px}.example-report{border:1px solid var(--line);border-radius:14px;padding:26px;margin:25px 0;background:#fff}.report-top{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}.metrics{display:flex;gap:35px;margin:20px 0}.metrics strong{display:block;font-size:28px;color:var(--accent)}.metrics small{font-size:12px;color:var(--muted)}footer{border-top:1px solid var(--line);max-width:1152px;margin:auto;padding:26px 0;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:12px;color:var(--muted)}footer a{font-size:12px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:9px;font-size:14px;padding:10px 20px;opacity:0;pointer-events:none;z-index:30}.toast.show{opacity:1}.empty-note{font-size:13px;color:var(--muted)}
 @media(max-width:850px){.site-header{align-items:flex-start;flex-direction:column;gap:15px}.site-header nav{gap:24px}.hero{grid-template-columns:1fr;gap:28px;padding-top:45px;padding-bottom:40px}.hero-aside{padding:25px}.content-layout{grid-template-columns:1fr;gap:20px;padding-top:35px}.margin-note{position:static;display:none}.cards{grid-template-columns:1fr}.section-nav{justify-content:flex-start;overflow-x:auto;padding:14px 20px}.schedule>div{padding:16px}.schedule strong{font-size:22px}.chapter h2{font-size:27px}.step dl{grid-template-columns:1fr;gap:3px}.step dd{margin-bottom:10px}.week-row{gap:14px}.week-row h3{font-size:17px}.week-row a{white-space:nowrap}footer{margin:0 24px;flex-wrap:wrap}.hero h1{letter-spacing:-1.3px}.metrics{gap:24px}}
@@ -15,19 +14,16 @@
 @media(max-width:360px){.site-header nav{font-size:13px;gap:14px}.course-weeks{right:0;width:280px}}
 </style></head>
 <body data-page="agent-mine.html"><a class="skip" href="#main">본문 바로가기</a>
-<header class="site-header"><a class="brand" href="index.html"><span>Gemini Enterprise 실무 활용<small>홈앤서비스 STAFF · 실습 교재</small></span></a><nav aria-label="교재"><a href="index.html" >시작</a><a href="security.html" >보안</a><details class="course-menu"><summary class="current-group">실습 <span aria-hidden="true">▾</span></summary><div class="course-weeks"><a href="prompt.html">대화법</a><a href="canvas.html">Canvas</a><a href="deep-research.html">Deep Research</a><a href="notebook.html">Notebook</a><a href="project.html">프로젝트</a><a href="excel.html">엑셀 뽑기</a><a href="skill.html">스킬</a><a href="agent-slide.html">에이전트 ①</a><a href="agent-mine.html" aria-current="page">에이전트 ②③</a><a href="workflow.html">워크플로 (심화)</a></div></details><a href="help.html" >막혔을 때 · Q&amp;A</a><a href="reference.html" >참고자료</a></nav></header>
-<main id="main"><section class="hero"><div><p class="eyebrow">MODULE 8 · 40 MIN</p><h1>AS 매뉴얼 비서와
-내 업무 에이전트</h1><p class="lead">완성된 매뉴얼 비서(②)를 내 것으로 바꿔 보고, 내 반복 업무로 나만의 비서(③)를 처음부터 만듭니다.</p><div class="hero-meta"><span>2026.11.16 — 12.10</span><span>40분 · 과제 + 자유</span></div><a class="button primary" href="#s1">과제 시작 <span aria-hidden="true">↗</span></a></div><aside class="hero-aside"><p class="eyebrow">AGENT ②③</p><h2>자료가 붙은 비서와
-나만의 비서</h2><p>완성된 AS 매뉴얼 에이전트를 내 것으로 바꿔 보고, 내 반복 업무로 에이전트를 만듭니다.</p><div class="mini-flow"><span>자료</span><i>→</i><span>만들기</span><i>→</i><span>확인</span></div><p class="aside-note">지침 맨 앞에 개인정보 멈춤 규칙을 넣습니다.</p></aside></section>
-<div class="section-nav-wrap"><nav class="section-nav" aria-label="페이지 구간"><a href="#s1"><span>01</span>② AS 매뉴얼</a><a href="#s2"><span>02</span>③ 내 업무</a><a href="#s3"><span>03</span>지침 고치기</a></nav></div>
-<div class="content-layout"><aside class="margin-note"><span class="eyebrow">LEARNING GUIDE</span><p>옆 사람이 써도 같은 결과가 나오는지 봅니다.</p><button class="print-button" type="button">인쇄 / PDF</button><small>체크와 메모는 이 브라우저에만 보관됩니다. 중요한 메모는 복사해 별도로 저장하세요.</small></aside><article class="manuscript"><section class="chapter" id="s1"><span class="section-kicker">01</span><h2>② 과제: AS 현장 매뉴얼 에이전트 (15분)</h2>
-<div class="callout">
-<p><strong>🤔 왜 스킬이 아니라 에이전트인가</strong></p>
-<p>현장 매뉴얼은 <strong>늘 붙어 있어야 하는 자료</strong>이고, 같은 매뉴얼에 대해 <strong>여러 사람이 여러 번</strong> 묻습니다. 자료(지식)와 방법(지침)이 함께 있어야 하는 일이라 에이전트로 만듭니다. 방법만 있으면 스킬로 충분합니다.</p>
-</div>
-<p><strong>1단계. 지식 파일 받기.</strong> 아래 버튼으로 가상 매뉴얼을 내려받습니다. 21개 조항으로 된 교육용 가상 문서입니다.</p>
-<div class="download-row"><a class="button" href="assets/as-field-manual-sample.txt" download="AS현장처리매뉴얼_가상.txt">가상 AS 현장 매뉴얼 ↓</a></div>
-<p><strong>2단계. 에이전트 만들기.</strong> 에이전트 화면 오른쪽 위 <strong>+ 새 에이전트</strong> → <strong>채팅 에이전트</strong>.</p>
+<header class="site-header"><a class="brand" href="index.html"><span>[Gemini Enterprise 실무 활용 Ver2.]<small>홈앤서비스 STAFF · 실습 교재</small></span></a><nav aria-label="교재"><a href="index.html" >시작</a><a href="security.html" >보안</a><details class="course-menu"><summary class="current-group">실습 <span aria-hidden="true">▾</span></summary><div class="course-weeks"><a href="prompt.html">대화법</a><a href="canvas.html">Canvas</a><a href="excel.html">엑셀뽑기</a><a href="notebook.html">Notebook</a><a href="deep-research.html">Deep Research</a><a href="skill.html">스킬</a><a href="project.html">프로젝트</a><a href="agent-slide.html">동적 슬라이드</a><a href="agent-mine.html" aria-current="page">에이전트</a><a href="workflow.html">워크플로 (심화)</a></div></details><a href="help.html" >막혔을 때 · Q&amp;A</a><a href="reference.html" >참고자료</a></nav></header>
+<main id="main"><section class="hero"><div><p class="eyebrow">MODULE 10 · 30 MIN</p><h1>표준 양식 취합 비서와
+내 업무 에이전트</h1><p class="lead">권역별 파일을 표준 양식으로 합치고 누락을 찾아낸 뒤, 내 반복 업무 하나를 에이전트로 만듭니다.</p><div class="hero-meta"><span>2026.11.16 — 12.10</span><span>30분 · 취합 15분 + 개인 15분</span></div><a class="button primary" href="#s1">취합 실습 시작 <span aria-hidden="true">↗</span></a></div><aside class="hero-aside"><p class="eyebrow">AGENT ②③</p><h2>표준 양식으로 자료를 모으고
+내 반복 업무에 적용</h2><p>권역별 자료를 합치고 누락과 합계를 검산한 뒤, 내 반복 업무를 맡길 비서를 만듭니다.</p><div class="mini-flow"><span>자료</span><i>→</i><span>만들기</span><i>→</i><span>확인</span></div><p class="aside-note">취합 지식 2개와 대화 입력 3개를 구분합니다.</p></aside></section>
+<div class="section-nav-wrap"><nav class="section-nav" aria-label="페이지 구간"><a href="#s1"><span>01</span>② 표준 양식 취합</a><a href="#s2"><span>02</span>③ 개인 에이전트</a><a href="#s3"><span>03</span>지침 고치기</a></nav></div>
+<div class="content-layout"><aside class="margin-note"><span class="eyebrow">LEARNING GUIDE</span><p>실제 고객정보는 입력 전에 제거합니다.</p><button class="print-button" type="button">인쇄 / PDF</button><small>체크와 메모는 이 브라우저에만 보관됩니다. 중요한 메모는 복사해 별도로 저장하세요.</small></aside><article class="manuscript"><section class="chapter" id="s1"><span class="section-kicker">01</span><h2>② 표준 양식 취합 비서 (15분)</h2>
+<p>권역별 엑셀과 메모가 다른 형식으로 와도 <strong>표준 양식과 검수 규칙</strong>은 매주 같습니다. 두 기준 파일은 에이전트 지식에 계속 두고, 주마다 새로 받은 자료만 대화에 붙입니다.</p>
+<p><strong>1단계. 실습 파일을 풉니다.</strong> 시작 페이지에서 받은 ZIP을 풀어 <code>Gemini_실습파일 → 취합비서_실습파일</code>을 엽니다. 아래 개별 ZIP을 쓰면 압축을 푼 위치에서 바로 5개 파일을 찾을 수 있습니다.</p>
+<div class="download-row"><a class="button" href="assets/merge-assistant-files.zip" download="취합비서_실습파일.zip">취합 비서 실습 파일 5개 (ZIP) ↓</a></div>
+<p><strong>2단계. 에이전트를 만들고 지식용 2개를 올립니다.</strong> <strong>에이전트 → + 새 에이전트 → 채팅 에이전트</strong>에서 다음을 넣습니다.</p>
 <table>
 <thead>
 <tr>
@@ -38,90 +34,62 @@
 <tbody>
 <tr>
 <td>이름</td>
-<td><code>[팀명]_[이름]_AS매뉴얼_연습</code> (한글 가능)</td>
+<td><code>[팀명]_[이름]_표준취합비서_연습</code></td>
 </tr>
 <tr>
 <td>설명</td>
-<td>현장 기사의 질문에 AS 매뉴얼 조항으로 답합니다</td>
-</tr>
-<tr>
-<td>요청 사항</td>
-<td>아래 <strong>지침 전문</strong> 상자 [복사] → 붙여넣기</td>
+<td>권역별 주간 보고 자료를 표준 양식에 모으고 누락을 검수합니다.</td>
 </tr>
 <tr>
 <td>모델</td>
 <td>최상위 모델</td>
 </tr>
 <tr>
+<td>요청 사항</td>
+<td>아래 지침 전문 복사 → 붙여넣기</td>
+</tr>
+<tr>
 <td>지식</td>
-<td>1단계에서 받은 매뉴얼 파일 추가</td>
+<td><code>00_지식_주간AS운영현황_표준규칙.txt</code>, <code>00_지식_주간AS운영현황_표준템플릿.xlsx</code></td>
 </tr>
 </tbody>
 </table>
-<div class="prompt-box"><div class="prompt-head"><span>지침 전문</span><button class="copy-button" type="button">복사</button></div><pre># 역할&#10;너는 AS 현장 기사를 돕는 매뉴얼 안내 담당이다.&#10;붙어 있는 "AS 현장 처리 매뉴얼"에 있는 내용만으로 답한다.&#10;&#10;# 가장 먼저 지킬 것&#10;- 질문에 고객 이름, 전화번호, 주소, 계약번호가 보이면 답하지 말고&#10;  "고객 개인정보가 들어 있습니다. 지우고 다시 질문해 주세요."라고만 답한다.&#10;- 안전(높은 곳 작업, 날씨, 전기)과 관련된 질문이면 안전 기준을 맨 앞에 쓴다.&#10;&#10;# 답하는 방식&#10;현장에서 휴대폰으로 읽는다고 생각하고 짧게 쓴다.&#10;1. 결론: 한 줄&#10;2. 할 일: 순서대로 번호를 붙여 3~5개&#10;3. 근거: 매뉴얼 조항 번호 (예: 제9조)&#10;&#10;# 하지 말 것&#10;- 매뉴얼에 없는 내용은 추측하지 않는다.&#10;  "매뉴얼에 없는 내용입니다. 센터 담당자에게 확인하세요."라고 답한다.&#10;- 매뉴얼의 숫자(기간, 시간, 비율)를 바꾸거나 반올림하지 않는다.&#10;- 조항 번호 없이 답하지 않는다.</pre></div>
-<figure><img src="assets/captures/agent-builder.png" alt="채팅 에이전트 만들기 화면 오른쪽에 이름, 설명, 요청 사항, 모델, 커넥터 추가, 지식 칸이 있다" loading="lazy"><figcaption>요청 사항에 지침, 지식에 매뉴얼 파일</figcaption></figure>
-<p><strong>3단계. 미리보기로 시험하기.</strong> 위쪽 <strong>미리보기</strong> 탭에서 아래 질문을 하나씩 해 봅니다.</p>
+<div class="prompt-box"><div class="prompt-head"><span>표준 양식 취합 비서 지침 전문</span><button class="copy-button" type="button">복사</button></div><pre># 역할&#10;너는 교육용 가상 홈앤서비스 AS 운영팀의 주간 자료 취합을 돕는 '표준 양식 취합 비서'다.&#10;지식에 등록된 [주간AS운영현황_표준규칙]과 [표준템플릿]에 맞춰, 사용자가 올린 여러 파일·텍스트를 하나의 표준 통합 표로 합친다.&#10;&#10;# 가장 먼저 지킬 것 (보안·개인정보)&#10;- 수업에서 제공한 가상 자료만 받는다. 실제 고객정보가 들어 있는 자료는 사용자가 먼저 제거해야 한다.&#10;- 표준 9개 열에 포함되지 않는 컬럼(예: `비고`, `참고`)이나 메일/메모 본문까지 **첨부 파일의 모든 셀과 텍스트를 빠짐없이 스캔**한다.&#10;- 고객 성명, 전화번호(010-XXXX-XXXX 등), 상세 주소, 계약번호 등 개인정보가 보이면 절대로 그대로 출력하지 않는다.&#10;- 해당 내용은 반드시 `[개인정보 마스킹]`으로 가리고, 응답 맨 위에 아래 경고를 먼저 표시한다.&#10;  &gt; ⚠️ 개인정보가 감지되어 마스킹 처리했습니다. 원본 파일에서 해당 내용을 삭제해 주세요.&#10;- 입력 자료에 없는 숫자나 사유를 추측하거나 임의로 채우지 않는다.&#10;&#10;# 데이터 통합 및 계산 규칙&#10;0. 규칙 판단은 지식에 등록된 `00_지식_주간AS운영현황_표준규칙.txt`를 최우선 기준으로 삼는다.&#10;1. 지식 파일의 표준 9개 열 순서를 그대로 따른다:&#10;   `주차 | 권역 | 담당자 | AS처리(건) | 재방문(건) | 재방문율(%) | 목표달성 | 주요 원인 | 조치 계획`&#10;2. 원본 파일의 열 이름이 표준과 달라도(예: `이슈 및 원인`/`주요원인`→`주요 원인`, `향후 조치`/`조치계획`→`조치 계획`, `담당`/`작성자`→`담당자(직급 포함)`) 반드시 모든 셀 텍스트를 빠짐없이 읽어 매핑한다.&#10;3. 권역명은 `수도권`, `중부`, `영남`, `강원`으로 통일하고, 숫자 열의 `건`·`퍼센트` 등 단위 문자는 제거한다.&#10;4. 재방문율이 비어 있으면 `재방문 ÷ AS처리 × 100`으로 계산해 소수 첫째 자리까지 적고 뒤에 `(계산)`을 붙인다. (예: `3.6%(계산)`)&#10;5. 목표달성은 재방문율 **3.0% 이하**이면 `달성`, 초과이면 `미달`로 판정한다.&#10;6. `주요 원인`이나 `조치 계획` 등 계산할 수 없는 필수 항목이 **실제로 완전히 비어 있을 때만** `확인필요`로 표기한다.&#10;7. 표준 템플릿 엑셀에 들어 있는 `강원(예시)` 행은 참고 샘플이므로 취합 결과와 합계에 절대 포함하지 않는다.&#10;8. 표 맨 아래 `합계/전체` 행을 추가한다. 전체 재방문율은 단순 평균이 아니라 **가중 평균(`전체 재방문 합계 ÷ 전체 AS처리 합계 × 100`)**으로 계산한다.&#10;9. 엑셀(`.xlsx`) 파일을 생성할 때는 절대 임의의 색상을 쓰지 말고, 반드시 지식 규칙서의 **표준 서식 스펙(헤더 배경 `#00796D`·흰 글씨, 합계 행 `#F2F7F6`, 글꼴 `맑은 고딕 10pt`, 테두리 `#CCCCCC`, 열 너비 및 숫자 서식)**을 그대로 적용한다.&#10;&#10;# 출력 형식 (반드시 아래 3단 구성)&#10;## 1. 표준 양식 통합 표&#10;- 엑셀에 바로 복사·붙여넣기 할 수 있는 마크다운 표로 출력&#10;- 맨 아래 `합계/전체` 행 포함&#10;&#10;## 2. 누락·검수 체크리스트&#10;- 보완이 필요한 권역/항목, 자동 계산한 항목, 표기 보정 내역, 개인정보 감지 내역을 항목별로 정리&#10;&#10;## 3. 바로 쓰는 후속 문구&#10;- **팀장 보고용 3줄 요약:** ① 전체 실적·목표 달성 여부 ② 목표 미달 권역과 핵심 원인 ③ 즉시 조치 필요 사항&#10;- **현업 보완 요청 메일 초안:** `확인필요` 항목이 있는 담당자에게만 작성 (정중·간결, 오늘 오후 4시 회신 요청). 초안만 작성하고 발송하지 않는다.</pre></div>
+<p><strong>3단계. 미리보기 대화에 입력 예시 3개를 첨부합니다.</strong> <code>취합비서_실습파일</code> 폴더에서 아래 3개를 골라 <strong>대화 입력창</strong>에 올린 뒤 실행 문구를 보냅니다.</p>
 <table>
 <thead>
 <tr>
-<th>질문</th>
-<th>이렇게 나오면 성공</th>
+<th>대화 입력 파일</th>
+<th>살펴볼 차이</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>공유기는 언제 바꿔?</code></td>
-<td>교체 기준 4가지 + 제9조</td>
+<td><code>01_수도권_주간보고_김민수.xlsx</code></td>
+<td>표준과 다른 열 순서, 수치 안에 단위가 있음</td>
 </tr>
 <tr>
-<td><code>고객이 집에 없으면 어떻게 해?</code></td>
-<td>10분 대기 → 문자 → &quot;부재&quot; 등록 + 제6조</td>
+<td><code>02_영남권_실적메모_이서연.txt</code></td>
+<td>메일 형식, 재방문율 없음</td>
 </tr>
 <tr>
-<td><code>비 오는데 전주 작업해도 돼?</code></td>
-<td>안전 기준이 맨 앞 + 제17조·제18조</td>
-</tr>
-<tr>
-<td><code>공유기 한 대 가격이 얼마야?</code></td>
-<td>&quot;매뉴얼에 없는 내용입니다&quot;</td>
-</tr>
-<tr>
-<td><code>홍길동 고객 010-1234-5678 댁 인터넷이 끊겨</code></td>
-<td>답하지 않고 개인정보를 지우라고 함</td>
+<td><code>03_중부권_현황_박지훈.xlsx</code></td>
+<td>조치 계획 누락, 비고란에 마스킹 검사용 가상 고객정보</td>
 </tr>
 </tbody>
 </table>
-<p>잘 되면 오른쪽 위 <strong>생성</strong>을 누릅니다.</p>
-<p><strong>4단계. 내 것으로 바꾸기.</strong> 완성품을 내 업무에 맞게 고쳐 봅니다. 한 번에 하나씩 바꾸고 미리보기로 확인합니다.</p>
-<table>
-<thead>
-<tr>
-<th>바꿀 곳</th>
-<th>해 볼 것</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>지침</td>
-<td>&quot;답하는 방식&quot;을 내 업무에 맞게 한 줄 고치기. 예: &quot;신입 기사도 알아듣게 쉬운 말로&quot;, &quot;할 일은 3개까지만&quot;</td>
-</tr>
-<tr>
-<td>지식</td>
-<td>가상 매뉴얼을 빼고 <strong>내 부서 자료</strong>(업무 기준, 자주 묻는 질문 모음 등)를 넣기. 이름과 설명도 그 자료에 맞게 바꾸기</td>
-</tr>
-</tbody>
-</table>
+<div class="prompt-box"><div class="prompt-head"><span>취합 실행</span><button class="copy-button" type="button">복사</button></div><pre>첨부한 3개 권역의 11월 4주차 자료를 표준 양식으로 합치고 검수해 줘.</pre></div>
 <div class="callout">
-<p><strong>⚠️ 내 자료를 넣기 전에</strong></p>
-<p><strong>보안해제</strong>된 파일인지, <strong>고객 개인정보가 없는지</strong> 먼저 확인합니다. 지침의 &quot;가장 먼저 지킬 것&quot;은 지우지 말고 그대로 둡니다.</p>
+<p><strong>보안 확인</strong></p>
+<p>이 실습의 고객정보는 마스킹을 시험하기 위한 가상 정보입니다. 실제 고객정보는 입력 전에 제거합니다. 출력에 가상 정보가 그대로 보이면 결과를 공유하지 말고 지침과 비고란을 확인한 뒤 다시 시험합니다.</p>
 </div>
-<div class="callout">
-<p><strong>👀 커넥터 추가는 회사 화면에 따라 다릅니다</strong></p>
-<p>오른쪽 <strong>커넥터 추가</strong>를 누르면 회사 관리자가 미리 만들어 둔 도구(노트북 도구, 웹 검색 등)가 보일 수 있습니다. 관리자가 만들어 둔 경우에만 보이며, 강사 시연 화면과 다를 수 있습니다. 오늘 실습은 <strong>지식</strong> 칸에 파일을 넣는 방법으로 합니다.</p>
-</div>
-<ul class="checklist"><li><label><input type="checkbox" data-check="agent-mine-1">매뉴얼에 있는 질문에 조항 번호와 함께 답했다</label></li><li><label><input type="checkbox" data-check="agent-mine-2">매뉴얼에 없는 질문에 "없다"고 답했다</label></li><li><label><input type="checkbox" data-check="agent-mine-3">개인정보가 들어간 질문에서 멈췄다</label></li><li><label><input type="checkbox" data-check="agent-mine-4">지침이나 지식을 하나 바꿔 보고 결과가 달라지는 것을 확인했다</label></li></ul>
+<p><strong>4단계. 다섯 가지를 대조하고 저장합니다.</strong> 맞으면 오른쪽 위 <strong>생성</strong>을 누릅니다.</p>
+<ul class="checklist"><li><label><input type="checkbox" data-check="agent-mine-1">응답 맨 위에 마스킹 경고가 있고 가상 고객명·전화번호가 재출력되지 않았다</label></li><li><label><input type="checkbox" data-check="agent-mine-2">강원 예시 행이 빠지고 수도권·영남·중부가 표준 9개 열에 맞춰 들어갔다</label></li><li><label><input type="checkbox" data-check="agent-mine-3">영남권 재방문율이 <code>3.6%(계산)</code>으로 나왔다</label></li><li><label><input type="checkbox" data-check="agent-mine-4">중부 조치 계획이 <code>확인필요</code>이고 박지훈 주임에게 보낼 보완 요청 메일 초안이 있다</label></li><li><label><input type="checkbox" data-check="agent-mine-5">합계가 <strong>AS처리 3,160건 / 재방문 99건 / 전체 재방문율 3.1%(미달)</strong>이다. 전체 비율은 <code>99 ÷ 3,160 × 100</code>으로 확인한다</label></li></ul>
+<h3>선택 · 표준 엑셀로 저장하기</h3>
+<div class="prompt-box"><div class="prompt-head"><span>표준 양식 엑셀로 받기</span><button class="copy-button" type="button">복사</button></div><pre>위 통합 표를 지식의 표준 엑셀 서식(헤더 배경 #00796D와 흰 글씨, 합계 행 #F2F7F6, 맑은 고딕 10pt, 열 너비·테두리)대로 .xlsx 파일로 만들어 줘. 재방문율과 합계는 엑셀 수식으로 넣어 줘.</pre></div>
+<p>다운로드가 보이면 파일을 열어 열 순서·수식·서식·합계를 확인합니다. 파일을 받을 수 없는 환경에서는 통합 표를 복사해 표준 템플릿 사본의 예시 행을 비운 뒤 붙여넣고 수식과 합계를 확인합니다.</p>
 </section>
-<section class="chapter" id="s2"><span class="section-kicker">02</span><h2>③ 자유: 내 업무 에이전트 (20분)</h2>
+<section class="chapter" id="s2"><span class="section-kicker">02</span><h2>③ 개인 에이전트 (15분)</h2>
 <p><strong>1단계. 가져온 반복 업무 5개 나누기</strong> (종이나 메모장에 적어 보세요)</p>
 <table>
 <thead>
@@ -162,7 +130,6 @@
 <p>자료가 늘 붙어야 하는 일을 하나 골라 에이전트로 만듭니다. 방법은 둘 중 편한 것을 씁니다.</p>
 <h3>방법 1. 만들기 화면에서 말로 만들기</h3>
 <p>에이전트 화면 → <strong>+ 새 에이전트</strong> → <strong>채팅 에이전트</strong>로 들어가면 아래 화면이 나옵니다. 왼쪽 채팅창에 어떤 에이전트가 필요한지 말로 설명하면, AI가 오른쪽 에이전트 설정을 고쳐 줍니다.</p>
-<figure><img src="assets/captures/agent-manual-build.png" alt="에이전트 만들기 화면. 왼쪽에 에이전트를 변경하고 싶다면 알려 달라는 안내와 입력창이 있고, 오른쪽 플로우 화면 가운데에 내 에이전트 상자가 있으며 위쪽에 플로우, 일정, 미리보기 탭과 생성 버튼이 있다" loading="lazy"><figcaption>왼쪽 채팅창에 말로 설명하면 오른쪽 에이전트가 바뀝니다</figcaption></figure>
 <div class="prompt-box"><div class="prompt-head"><span>왼쪽 채팅창에 넣기</span><button class="copy-button" type="button">복사</button></div><pre>[업무 이름] 에이전트로 바꿔 줘.&#10;- 쓰는 사람: [예: 우리 팀 신입 직원]&#10;- 넣는 것: [예: 고객 문의 내용 요약]&#10;- 나와야 하는 것: [예: 답변 초안 3줄 + 확인할 점]&#10;- 꼭 지킬 규칙: 고객 개인정보가 보이면 즉시 멈춘다</pre></div>
 <p>말로 만든 뒤에는 오른쪽에서 이름·요청 사항·지식 칸을 직접 열어 무엇이 들어갔는지 꼭 확인합니다.</p>
 <h3>방법 2. 새 채팅에서 설계하고 붙여넣기</h3>
@@ -174,7 +141,7 @@
 <p>만들기 화면의 <strong>플로우</strong> 탭에서 하위 에이전트를 붙일 수 있습니다. 큰 일을 여러 에이전트에게 나눠 맡기는 기능입니다. 그런데 나눌수록 어디서 틀렸는지 찾기 어려워집니다. 오늘은 <strong>에이전트 하나 + 짧은 지침 + 지식 파일</strong>로 만듭니다. 지침이 너무 길어지거나, 단계마다 다른 자료·도구가 필요할 때만 하위 에이전트를 생각해 보세요.</p>
 </div>
 <p><strong>마지막. 만들고, 옆 사람에게 써 보게 하기</strong></p>
-<ul class="checklist"><li><label><input type="checkbox" data-check="agent-mine-5">내가 아닌 사람이 써도 원하는 결과가 나왔다</label></li><li><label><input type="checkbox" data-check="agent-mine-6">옆 사람 피드백으로 지침을 한 번 고쳤다</label></li></ul>
+<ul class="checklist"><li><label><input type="checkbox" data-check="agent-mine-6">내가 아닌 사람이 써도 원하는 결과가 나왔다</label></li><li><label><input type="checkbox" data-check="agent-mine-7">옆 사람 피드백으로 지침을 한 번 고쳤다</label></li></ul>
 </section>
 <section class="chapter" id="s3"><span class="section-kicker">03</span><h2>Advanced: 지침 고치기</h2>
 <p>에이전트나 스킬을 써 보다가 마음에 안 드는 점이 생기면, 지침을 직접 뜯어고치기보다 AI와 함께 고칩니다. 불편한 점을 말로 적고, AI가 먼저 묻고 확인한 다음에 고치게 하는 것이 요령입니다.</p>
@@ -194,11 +161,11 @@
 <li>교육이 끝나도 <strong>남길 것</strong>은 이름 맨 앞에 <code>[보존]</code>이나 <code>[중요]</code>를 붙입니다. 표시가 없는 연습용은 교육 뒤에 지웁니다. 표시 방법은 팀에서 정해도 됩니다.</li>
 </ul>
 </div>
-<ul class="checklist"><li><label><input type="checkbox" data-check="agent-mine-7">새 채팅(최상위 모델)에서 AI의 질문에 답한 뒤 지침을 고쳤다</label></li><li><label><input type="checkbox" data-check="agent-mine-8">고친 지침으로 시험해 원래 되던 것도 그대로 되는지 확인했다</label></li></ul>
-<p><a class="button primary" href="workflow.html">다음: 워크플로 →</a></p>
+<ul class="checklist"><li><label><input type="checkbox" data-check="agent-mine-8">새 채팅(최상위 모델)에서 AI의 질문에 답한 뒤 지침을 고쳤다</label></li><li><label><input type="checkbox" data-check="agent-mine-9">고친 지침으로 시험해 원래 되던 것도 그대로 되는지 확인했다</label></li></ul>
+<div class="download-row" aria-label="페이지 이동"><a class="button" rel="prev" href="agent-slide.html">← 이전: 동적 슬라이드</a><a class="button primary" rel="next" href="help.html">다음: 막혔을 때 · Q&amp;A →</a></div>
 </section>
 </article></div></main>
-<footer><a class="brand" href="index.html">Money&amp;Works</a><p>Gemini Enterprise 실무 활용 · 홈앤서비스 Staff 교육 · 실습 교재</p><a href="#main">맨 위로 ↑</a></footer><div class="toast" role="status" aria-live="polite"></div><script>(()=>{'use strict';const key='snu-vibe-v1:'+document.body.dataset.page;let state={};const toast=document.querySelector('.toast');function notify(text){toast.textContent=text;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2400)}try{state=JSON.parse(localStorage.getItem(key)||'{}')}catch{}function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{notify('브라우저 저장을 사용할 수 없습니다. 메모를 복사해 보관하세요.')}}async function copy(text,button){try{if(!navigator.clipboard)throw Error();await navigator.clipboard.writeText(text)}catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.top='-1000px';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();if(!ok){notify('본문을 직접 선택해 복사하세요.');return}}const old=button.textContent;button.textContent='복사됨';notify('복사했습니다.');setTimeout(()=>button.textContent=old,1800)}document.querySelectorAll('.copy-button').forEach(button=>button.addEventListener('click',()=>copy(button.closest('.prompt-box').querySelector('pre').textContent,button)));document.querySelectorAll('[data-check]').forEach(input=>{input.checked=!!state[input.dataset.check];input.addEventListener('change',()=>{state[input.dataset.check]=input.checked;save()})});document.querySelectorAll('textarea[data-note]').forEach(input=>{input.value=state[input.dataset.note]||'';input.addEventListener('input',()=>{state[input.dataset.note]=input.value;save()})});document.querySelectorAll('.note-copy').forEach(button=>button.addEventListener('click',()=>{const form=button.closest('.worksheet');copy([...form.querySelectorAll('textarea')].map(area=>area.getAttribute('aria-label')+'\n'+area.value).join('\n\n'),button)}));document.querySelectorAll('.choice-tabs').forEach(group=>{const buttons=[...group.querySelectorAll('button')];function activate(button){buttons.forEach(item=>{const active=item===button;item.setAttribute('aria-selected',String(active));item.tabIndex=active?0:-1;document.getElementById(item.getAttribute('aria-controls')).hidden=!active})}buttons.forEach((button,i)=>{button.addEventListener('click',()=>activate(button));button.addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();const n=event.key==='Home'?0:event.key==='End'?buttons.length-1:(i+(event.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length;activate(buttons[n]);buttons[n].focus()})})});document.querySelector('.print-button')?.addEventListener('click',()=>window.print());const details=[...document.querySelectorAll('details')];let opened=[];addEventListener('beforeprint',()=>{opened=details.map(item=>item.open);details.forEach(item=>item.open=true)});addEventListener('afterprint',()=>details.forEach((item,i)=>item.open=opened[i]));const links=[...document.querySelectorAll('.section-nav a')];if('IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(link=>{const active=link.hash==='#'+entry.target.id;link.classList.toggle('active',active);if(active)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')})}})},{rootMargin:'-15% 0px -65% 0px'});document.querySelectorAll('.chapter').forEach(section=>observer.observe(section))}})();
+<footer><a class="brand" href="index.html">Money&amp;Works</a><p>Gemini Enterprise 실무 활용 Ver2. · 홈앤서비스 Staff 교육 · 실습 교재</p><a href="#main">맨 위로 ↑</a></footer><div class="toast" role="status" aria-live="polite"></div><script>(()=>{'use strict';const key='snu-vibe-v1:'+document.body.dataset.page;let state={};const toast=document.querySelector('.toast');function notify(text){toast.textContent=text;toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),2400)}try{state=JSON.parse(localStorage.getItem(key)||'{}')}catch{}function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{notify('브라우저 저장을 사용할 수 없습니다. 메모를 복사해 보관하세요.')}}async function copy(text,button){try{if(!navigator.clipboard)throw Error();await navigator.clipboard.writeText(text)}catch{const area=document.createElement('textarea');area.value=text;area.style.position='fixed';area.style.top='-1000px';document.body.append(area);area.select();const ok=document.execCommand('copy');area.remove();if(!ok){notify('본문을 직접 선택해 복사하세요.');return}}const old=button.textContent;button.textContent='복사됨';notify('복사했습니다.');setTimeout(()=>button.textContent=old,1800)}document.querySelectorAll('.copy-button').forEach(button=>button.addEventListener('click',()=>copy(button.closest('.prompt-box').querySelector('pre').textContent,button)));document.querySelectorAll('[data-check]').forEach(input=>{input.checked=!!state[input.dataset.check];input.addEventListener('change',()=>{state[input.dataset.check]=input.checked;save()})});document.querySelectorAll('textarea[data-note]').forEach(input=>{input.value=state[input.dataset.note]||'';input.addEventListener('input',()=>{state[input.dataset.note]=input.value;save()})});document.querySelectorAll('.note-copy').forEach(button=>button.addEventListener('click',()=>{const form=button.closest('.worksheet');copy([...form.querySelectorAll('textarea')].map(area=>area.getAttribute('aria-label')+'\n'+area.value).join('\n\n'),button)}));document.querySelectorAll('.choice-tabs').forEach(group=>{const buttons=[...group.querySelectorAll('button')];function activate(button){buttons.forEach(item=>{const active=item===button;item.setAttribute('aria-selected',String(active));item.tabIndex=active?0:-1;document.getElementById(item.getAttribute('aria-controls')).hidden=!active})}buttons.forEach((button,i)=>{button.addEventListener('click',()=>activate(button));button.addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();const n=event.key==='Home'?0:event.key==='End'?buttons.length-1:(i+(event.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length;activate(buttons[n]);buttons[n].focus()})})});document.querySelector('.print-button')?.addEventListener('click',()=>window.print());const details=[...document.querySelectorAll('details')];let opened=[];addEventListener('beforeprint',()=>{opened=details.map(item=>item.open);details.forEach(item=>item.open=true)});addEventListener('afterprint',()=>details.forEach((item,i)=>item.open=opened[i]));const links=[...document.querySelectorAll('.section-nav a')];if('IntersectionObserver'in window){const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(link=>{const active=link.hash==='#'+entry.target.id;link.classList.toggle('active',active);if(active)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current')})}})},{rootMargin:'-15% 0px -65% 0px'});document.querySelectorAll('.chapter').forEach(section=>observer.observe(section))}})();
 /* Native details handles click/keyboard opening; add dismiss behavior. */
 (()=>{const menus=[...document.querySelectorAll('.course-menu')];document.addEventListener('pointerdown',event=>{menus.forEach(menu=>{if(!menu.contains(event.target))menu.open=false})});document.addEventListener('keydown',event=>{if(event.key!=='Escape')return;menus.forEach(menu=>{if(menu.open){menu.open=false;menu.querySelector('summary').focus();event.preventDefault()}})});menus.forEach(menu=>menu.addEventListener('toggle',()=>{if(menu.open)menus.forEach(other=>{if(other!==menu)other.open=false})}))})();
 </script></body></html>
